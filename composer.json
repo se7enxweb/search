@@ -1,10 +1,11 @@
 {
-    "name": "ibexa/search",
+    "name": "se7enxweb/search",
     "description": "Ibexa DXP Search bundle",
     "type": "ibexa-bundle",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-search": "*"
+        "ezsystems/ezplatform-search": "*",
+        "ibexa/search": "*"
     },
     "autoload": {
         "psr-4": {
@@ -21,7 +22,7 @@
         }
     },
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ibexa/core": "~6.0.x-dev",
         "pagerfanta/pagerfanta": "^4.11",
         "symfony/config": "^8.1",
