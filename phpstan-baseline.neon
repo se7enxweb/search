@@ -1,6 +1,18 @@
 parameters:
 	ignoreErrors:
 		-
+			message: '#^Parameter \#1 \$query of class Ibexa\\Search\\Model\\SuggestionQuery constructor expects string, bool\|float\|int\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/bundle/ArgumentResolver/SuggestionQueryArgumentResolver.php
+
+		-
+			message: '#^Parameter \#3 \$languageCode of class Ibexa\\Search\\Model\\SuggestionQuery constructor expects string\|null, bool\|float\|int\|string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/bundle/ArgumentResolver/SuggestionQueryArgumentResolver.php
+
+		-
 			message: '#^Method Ibexa\\Bundle\\Search\\DependencyInjection\\Configuration\\Parser\\Search\:\:addSemanticConfig\(\) has no return type specified\.$#'
 			identifier: missingType.return
 			count: 1
@@ -19,7 +31,25 @@ parameters:
 			path: src/bundle/DependencyInjection/IbexaSearchExtension.php
 
 		-
+			message: '#^Method Ibexa\\Bundle\\Search\\DependencyInjection\\IbexaSearchExtension\:\:load\(\) has parameter \$configs with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/DependencyInjection/IbexaSearchExtension.php
+
+		-
 			message: '#^Method Ibexa\\Bundle\\Search\\Form\\ChoiceLoader\\ConfiguredLanguagesChoiceLoader\:\:getChoiceList\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ConfiguredLanguagesChoiceLoader.php
+
+		-
+			message: '#^Method Ibexa\\Bundle\\Search\\Form\\ChoiceLoader\\ConfiguredLanguagesChoiceLoader\:\:loadChoicesForValues\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ConfiguredLanguagesChoiceLoader.php
+
+		-
+			message: '#^Method Ibexa\\Bundle\\Search\\Form\\ChoiceLoader\\ConfiguredLanguagesChoiceLoader\:\:loadValuesForChoices\(\) has parameter \$choices with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
 			path: src/bundle/Form/ChoiceLoader/ConfiguredLanguagesChoiceLoader.php
@@ -31,13 +61,43 @@ parameters:
 			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
 
 		-
-			message: '#^Parameter \#1 \$array of function usort expects TArray of array\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\>, iterable\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\> given\.$#'
+			message: '#^Method Ibexa\\Bundle\\Search\\Form\\ChoiceLoader\\ContentTypeChoiceLoader\:\:loadChoicesForValues\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
+
+		-
+			message: '#^Method Ibexa\\Bundle\\Search\\Form\\ChoiceLoader\\ContentTypeChoiceLoader\:\:loadValuesForChoices\(\) has parameter \$choices with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
+
+		-
+			message: '#^Parameter \#1 \$array of function usort expects array\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\>, iterable\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
+
+		-
+			message: '#^Parameter \#1 \$array_arg of function usort expects array\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\>, iterable\<Ibexa\\Contracts\\Core\\Repository\\Values\\ContentType\\ContentType\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
+
+		-
+			message: '#^Parameter \#1 \$s1 of function strnatcasecmp expects string, string\|null given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
 
 		-
 			message: '#^Parameter \#1 \$string1 of function strnatcasecmp expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
+
+		-
+			message: '#^Parameter \#2 \$s2 of function strnatcasecmp expects string, string\|null given\.$#'
 			identifier: argument.type
 			count: 1
 			path: src/bundle/Form/ChoiceLoader/ContentTypeChoiceLoader.php
@@ -175,12 +235,6 @@ parameters:
 			path: src/bundle/Form/DataTransformer/DateIntervalTransformer.php
 
 		-
-			message: '#^Class Ibexa\\Bundle\\Search\\Form\\DataTransformer\\DateIntervalTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/bundle/Form/DataTransformer/DateIntervalTransformer.php
-
-		-
 			message: '#^Method Ibexa\\Bundle\\Search\\Form\\DataTransformer\\DateIntervalTransformer\:\:reverseTransform\(\) has parameter \$value with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -205,22 +259,10 @@ parameters:
 			path: src/bundle/Form/DataTransformer/DateIntervalTransformer.php
 
 		-
-			message: '#^Class Ibexa\\Bundle\\Search\\Form\\DataTransformer\\UserTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/bundle/Form/DataTransformer/UserTransformer.php
-
-		-
 			message: '#^Instanceof between Ibexa\\Contracts\\Core\\Repository\\Values\\User\\User and Ibexa\\Contracts\\Core\\Repository\\Values\\User\\User will always evaluate to true\.$#'
 			identifier: instanceof.alwaysTrue
 			count: 1
 			path: src/bundle/Form/DataTransformer/UserTransformer.php
-
-		-
-			message: '#^Class Ibexa\\Bundle\\Search\\Form\\DataTransformer\\UsersTransformer implements generic interface Symfony\\Component\\Form\\DataTransformerInterface but does not specify its types\: T, R$#'
-			identifier: missingType.generics
-			count: 1
-			path: src/bundle/Form/DataTransformer/UsersTransformer.php
 
 		-
 			message: '#^Instanceof between Ibexa\\Bundle\\Search\\Form\\Data\\SearchUsersData and Ibexa\\Bundle\\Search\\Form\\Data\\SearchUsersData will always evaluate to true\.$#'
@@ -355,6 +397,12 @@ parameters:
 			path: src/lib/Mapper/PagerSearchContentToDataMapper.php
 
 		-
+			message: '#^Parameter \#1 \$input of function array_filter expects array, iterable\<Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Language\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: src/lib/Mapper/PagerSearchContentToDataMapper.php
+
+		-
 			message: '#^Property Ibexa\\Contracts\\Core\\Repository\\Values\\Content\\Search\\SearchHit\:\:\$score \(float\) on left side of \?\? is not nullable\.$#'
 			identifier: nullCoalesce.property
 			count: 1
@@ -367,16 +415,58 @@ parameters:
 			path: src/lib/QueryType/SearchQueryType.php
 
 		-
+			message: '#^Method Ibexa\\Search\\Serializer\\Normalizer\\Suggestion\\ContentSuggestionNormalizer\:\:normalize\(\) has parameter \$context with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/lib/Serializer/Normalizer/Suggestion/ContentSuggestionNormalizer.php
+
+		-
+			message: '#^Method Ibexa\\Search\\Serializer\\Normalizer\\Suggestion\\LocationNormalizer\:\:normalize\(\) has parameter \$context with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/lib/Serializer/Normalizer/Suggestion/LocationNormalizer.php
+
+		-
+			message: '#^Method Ibexa\\Search\\Serializer\\Normalizer\\Suggestion\\ParentLocationCollectionNormalizer\:\:normalize\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/lib/Serializer/Normalizer/Suggestion/ParentLocationCollectionNormalizer.php
+
+		-
 			message: '#^PHPDoc tag @return has invalid value \(array\<int,mixed\>\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 133 on line 5$#'
 			identifier: phpDoc.parseError
 			count: 1
 			path: src/lib/Serializer/Normalizer/Suggestion/ParentLocationCollectionNormalizer.php
 
 		-
+			message: '#^Method Ibexa\\Search\\Serializer\\Normalizer\\Suggestion\\SuggestionCollectionNormalizer\:\:normalize\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: src/lib/Serializer/Normalizer/Suggestion/SuggestionCollectionNormalizer.php
+
+		-
 			message: '#^PHPDoc tag @return has invalid value \(array\<string,mixed\>\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 132 on line 5$#'
 			identifier: phpDoc.parseError
 			count: 1
 			path: src/lib/Serializer/Normalizer/Suggestion/SuggestionCollectionNormalizer.php
+
+		-
+			message: '#^Call to an undefined method object\:\:getQuery\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/lib/Service/Event/SuggestionService.php
+
+		-
+			message: '#^Call to an undefined method object\:\:getSuggestionCollection\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: src/lib/Service/Event/SuggestionService.php
+
+		-
+			message: '#^Call to an undefined method object\:\:isPropagationStopped\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: src/lib/Service/Event/SuggestionService.php
 
 		-
 			message: '#^Method Ibexa\\Search\\View\\SearchViewBuilder\:\:buildView\(\) has parameter \$parameters with no value type specified in iterable type array\.$#'
@@ -443,3 +533,4 @@ parameters:
 			identifier: phpDoc.parseError
 			count: 1
 			path: tests/lib/SortingDefinition/Provider/RelevanceSortingDefinitionProviderTest.php
+
