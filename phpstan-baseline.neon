@@ -241,18 +241,6 @@ parameters:
 			path: src/lib/QueryType/SearchQueryType.php
 
 		-
-			message: '#^PHPDoc tag @return has invalid value \(array\<int,mixed\>\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 133 on line 5$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/lib/Serializer/Normalizer/Suggestion/ParentLocationCollectionNormalizer.php
-
-		-
-			message: '#^PHPDoc tag @return has invalid value \(array\<string,mixed\>\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 132 on line 5$#'
-			identifier: phpDoc.parseError
-			count: 1
-			path: src/lib/Serializer/Normalizer/Suggestion/SuggestionCollectionNormalizer.php
-
-		-
 			message: '#^Method Ibexa\\Search\\View\\SearchViewBuilder\:\:buildView\(\) has parameter \$parameters with no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
