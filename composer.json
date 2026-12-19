@@ -1,10 +1,11 @@
 {
-    "name": "ibexa/search",
+    "name": "se7enxweb/search",
     "description": "Ibexa DXP Search bundle",
     "type": "ibexa-bundle",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-search": "*"
+        "ezsystems/ezplatform-search": "*",
+        "ibexa/search": "self.version"
     },
     "autoload": {
         "psr-4": {
@@ -21,27 +22,21 @@
         }
     },
     "require": {
-        "php": " >=8.3",
-        "ibexa/core": "~5.0.x-dev",
+        "php": ">=8.3 <8.8",
         "pagerfanta/pagerfanta": "^3.6.2",
-        "symfony/config": "^7.4",
-        "symfony/dependency-injection": "^7.4",
-        "symfony/event-dispatcher": "^7.4",
-        "symfony/form": "^7.4",
-        "symfony/http-foundation": "^7.4",
-        "symfony/http-kernel": "^7.4",
-        "symfony/serializer": "^7.4"
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/synergy": "~7.4.28"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~5.0.x-dev",
-        "ibexa/doctrine-schema": "~5.0.x-dev",
-        "ibexa/rector": "~5.0.x-dev",
         "matthiasnoback/symfony-dependency-injection-test": "^5.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
-        "phpunit/phpunit": "^9.6"
+        "phpunit/phpunit": "^9.6",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-migrations": "^5.0.11.1",
+        "se7enxweb/doctrine-schema": "^5.0.11.1",
+        "se7enxweb/rector": "^5.0.11.1"
     },
     "scripts": {
         "fix-cs": "php-cs-fixer fix --config=.php-cs-fixer.php --show-progress=dots",
