@@ -44,6 +44,11 @@ class ConfiguredLanguagesChoiceLoader implements ChoiceLoaderInterface
         return new ArrayChoiceList($choices, $value);
     }
 
+    /**
+     * @param array<int|string, string> $values
+     *
+     * @return array<int|string, mixed>
+     */
     public function loadChoicesForValues(
         array $values,
         ?callable $value = null
@@ -57,6 +62,11 @@ class ConfiguredLanguagesChoiceLoader implements ChoiceLoaderInterface
         return $this->loadChoiceList($value)->getChoicesForValues($values);
     }
 
+    /**
+     * @param array<int|string, mixed> $choices
+     *
+     * @return array<int|string, string>
+     */
     public function loadValuesForChoices(
         array $choices,
         ?callable $value = null

@@ -23,7 +23,7 @@ final class SuggestionCollectionNormalizer implements
      * @param SuggestionCollection $object
      * @param array<string, mixed> $context
      *
-     * @return array<string,mixed>.
+     * @return array<string, mixed>
      */
     public function normalize(
         mixed $object,

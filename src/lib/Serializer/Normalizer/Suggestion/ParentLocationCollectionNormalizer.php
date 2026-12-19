@@ -23,7 +23,7 @@ final class ParentLocationCollectionNormalizer implements
      * @param ParentLocationCollection $object
      * @param array<string, mixed> $context
      *
-     * @return array<int,mixed>.
+     * @return array<int, mixed>
      */
     public function normalize(
         mixed $object,
