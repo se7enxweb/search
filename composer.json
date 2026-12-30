@@ -2,7 +2,7 @@
     "name": "se7enxweb/search",
     "description": "Ibexa DXP Search bundle",
     "type": "ibexa-bundle",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "replace": {
         "ezsystems/ezplatform-search": "*",
         "ibexa/search": "self.version"
